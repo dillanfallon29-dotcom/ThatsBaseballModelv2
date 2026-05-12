@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py --version)",
+      "Bash(where python *)",
+      "Bash(where py *)",
+      "Bash(where winget *)",
+      "Bash(winget --version)",
+      "WebSearch",
+      "WebFetch(domain:umpscorecards.com)",
+      "WebFetch(domain:the-odds-api.com)",
+      "WebFetch(domain:baseballsavant.mlb.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.rotowire.com)",
+      "WebFetch(domain:api.umpscorecards.com)"
+    ]
+  }
+}

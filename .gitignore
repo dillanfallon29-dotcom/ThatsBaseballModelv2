@@ -1,0 +1,28 @@
+# Secrets — NEVER commit
+.env
+.streamlit/secrets.toml
+
+# Local data (not relevant on cloud, would also leak picks/notes)
+pnl/
+cache/
+notes.md
+mlb_tonight_*.csv
+mlb_tonight_*.json
+mlb_tonight_*_xref.log
+backtest_*.csv
+
+# Python build artifacts
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# pybaseball local cache
+pybaseball_cache/
+
+# OS junk
+.DS_Store
+Thumbs.db
